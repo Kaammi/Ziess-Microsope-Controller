@@ -1454,184 +1454,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Diode:ESD9B3.3ST5G"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "ESD9B3.3ST5G"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Diode_SMD:D_SOD-923"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/ESD9B-D.PDF"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "ESD protection diode, 3.3Vrwm, SOD-923"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode TVS ESD"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "D*SOD?923*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "ESD9B3.3ST5G_0_1"
-				(polyline
-					(pts
-						(xy -2.54 -1.27) (xy 0 0) (xy -2.54 1.27) (xy -2.54 -1.27)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 1.27) (xy 2.54 -1.27) (xy 0 0) (xy 2.54 1.27)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "ESD9B3.3ST5G_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "A1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Interface_USB:ADUM3160"
 			(pin_names
 				(offset 1.016)
@@ -2203,6 +2025,273 @@
 						)
 					)
 					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Power_Protection:SP0502BAHT"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 5.715 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SP0502BAHT"
+				(at 5.715 0.635 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.715 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://www.littelfuse.com/~/media/files/littelfuse/technical%20resources/documents/data%20sheets/sp05xxba.pdf"
+				(at 3.175 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "TVS Diode Array, 5.5V Standoff, 2 Channels, SOT-23 package"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "usb esd protection suppression transient"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SP0502BAHT_0_0"
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "SP0502BAHT_0_1"
+				(rectangle
+					(start -4.445 2.54)
+					(end 4.445 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.302 1.016) (xy -3.302 1.27) (xy -1.905 1.27) (xy -1.778 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 2.54) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 -1.27) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -1.905 0) (xy -3.175 0) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -1.27)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.778 1.016) (xy 1.778 1.27) (xy 3.175 1.27) (xy 3.302 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy 1.905 0) (xy 3.175 0) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SP0502BAHT_1_1"
+				(pin passive line
+					(at -2.54 5.08 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3324,6 +3413,12 @@
 		(uuid "1affb0b8-618a-4fbb-aa20-75fd91213f46")
 	)
 	(junction
+		(at 80.01 130.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1b276428-2227-4807-8dbb-13c77520b726")
+	)
+	(junction
 		(at 102.87 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3378,16 +3473,28 @@
 		(uuid "43aa1b83-1b5b-4416-a016-36fdad8fbf17")
 	)
 	(junction
+		(at 105.41 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "43ae0f75-85d3-4df8-b6ee-44aa771e17ef")
+	)
+	(junction
 		(at 171.45 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "460bd01f-da70-4cd7-8c94-a0bd7c44eac8")
 	)
 	(junction
-		(at 95.25 130.81)
+		(at 82.55 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "536217cc-08a9-4ae1-9d62-9502b7e57014")
+		(uuid "53893251-2d5c-41f3-846c-1c69a38221ae")
+	)
+	(junction
+		(at 142.24 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6a44ded3-1e0a-4820-9daf-fc62701ac1cb")
 	)
 	(junction
 		(at 143.51 45.72)
@@ -3396,22 +3503,16 @@
 		(uuid "767d8d2d-51f3-4ae6-952b-147b91601403")
 	)
 	(junction
-		(at 142.24 34.29)
+		(at 137.16 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "78df1abe-6846-4391-b826-d9c2a3205879")
 	)
 	(junction
-		(at 105.41 34.29)
+		(at 114.3 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8859d8ac-7a4b-4fdf-9df0-8cd15aba2d77")
-	)
-	(junction
-		(at 95.25 113.03)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "885b436e-2565-4716-983a-8721049b49fc")
+		(uuid "798e50e1-54c9-4a8b-bdf0-28097862d709")
 	)
 	(junction
 		(at 134.62 45.72)
@@ -3442,6 +3543,10 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "deb26490-4cb9-4334-be76-4f9241c2c7d3")
+	)
+	(no_connect
+		(at 77.47 116.84)
+		(uuid "9c02da98-c896-4f48-8c98-34181ff78e9d")
 	)
 	(wire
 		(pts
@@ -3525,7 +3630,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 34.29) (xy 142.24 34.29)
+			(xy 105.41 34.29) (xy 114.3 34.29)
 		)
 		(stroke
 			(width 0)
@@ -3585,6 +3690,16 @@
 	)
 	(wire
 		(pts
+			(xy 142.24 44.45) (xy 142.24 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20565a04-dfdb-4b58-8367-9ee4c22f588b")
+	)
+	(wire
+		(pts
 			(xy 160.02 100.33) (xy 161.29 100.33)
 		)
 		(stroke
@@ -3595,7 +3710,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 128.27) (xy 95.25 130.81)
+			(xy 80.01 127) (xy 80.01 130.81)
 		)
 		(stroke
 			(width 0)
@@ -3815,7 +3930,17 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 41.91) (xy 142.24 40.64)
+			(xy 80.01 130.81) (xy 102.87 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61cc7054-5a80-4f1a-8c9a-104cc5edc768")
+	)
+	(wire
+		(pts
+			(xy 137.16 41.91) (xy 137.16 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3835,7 +3960,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 113.03) (xy 102.87 113.03)
+			(xy 72.39 113.03) (xy 82.55 113.03)
 		)
 		(stroke
 			(width 0)
@@ -3875,6 +4000,16 @@
 	)
 	(wire
 		(pts
+			(xy 82.55 113.03) (xy 82.55 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ca30e11-39c3-43e2-b853-0e1926e84520")
+	)
+	(wire
+		(pts
 			(xy 212.09 45.72) (xy 212.09 48.26)
 		)
 		(stroke
@@ -3882,6 +4017,16 @@
 			(type default)
 		)
 		(uuid "6e14aced-c422-4346-b2a6-1227945af277")
+	)
+	(wire
+		(pts
+			(xy 142.24 45.72) (xy 143.51 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fb29e5f-077b-49fd-bd52-b1ebdf74a62b")
 	)
 	(wire
 		(pts
@@ -3935,16 +4080,6 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 120.65) (xy 95.25 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c66910a-8d77-4414-87a2-1c82dab88de6")
-	)
-	(wire
-		(pts
 			(xy 153.67 73.66) (xy 153.67 72.39)
 		)
 		(stroke
@@ -3962,6 +4097,16 @@
 			(type default)
 		)
 		(uuid "83aae6ac-fa1e-4405-8fd9-d11f3fb08e54")
+	)
+	(wire
+		(pts
+			(xy 114.3 34.29) (xy 154.94 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "848c41ee-c7c2-4a13-b55e-d797edd8e5db")
 	)
 	(wire
 		(pts
@@ -4045,7 +4190,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 35.56) (xy 142.24 34.29)
+			(xy 137.16 35.56) (xy 137.16 34.29)
 		)
 		(stroke
 			(width 0)
@@ -4075,26 +4220,6 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 113.03) (xy 95.25 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a8d27aa9-0ce5-44e8-bcae-080ba8f8c169")
-	)
-	(wire
-		(pts
-			(xy 102.87 130.81) (xy 95.25 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aa6a5b39-8b8c-450d-a7c0-03e0e7c16183")
-	)
-	(wire
-		(pts
 			(xy 160.02 34.29) (xy 171.45 34.29)
 		)
 		(stroke
@@ -4105,7 +4230,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 45.72) (xy 143.51 45.72)
+			(xy 134.62 45.72) (xy 142.24 45.72)
 		)
 		(stroke
 			(width 0)
@@ -4185,16 +4310,6 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 34.29) (xy 154.94 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8cbbe6f-b51a-4dcc-b308-345ce8521658")
-	)
-	(wire
-		(pts
 			(xy 143.51 45.72) (xy 144.78 45.72)
 		)
 		(stroke
@@ -4215,7 +4330,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 118.11) (xy 82.55 119.38)
+			(xy 67.31 118.11) (xy 67.31 119.38)
 		)
 		(stroke
 			(width 0)
@@ -4455,13 +4570,13 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 130.81) (xy 95.25 132.08)
+			(xy 82.55 113.03) (xy 102.87 113.03)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f979e813-8010-4fd0-9a69-a795ae6ef1b2")
+		(uuid "f7636d49-df2b-4474-b727-fb57cf4fb63c")
 	)
 	(wire
 		(pts
@@ -4560,87 +4675,8 @@
 		(uuid "ef64e515-fa3a-4943-a50f-ddb869c9575a")
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 15.24 16.51 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "01314a0c-543b-44ea-8b2e-53149dab8e52")
-		(property "Reference" "#FLG06"
-			(at 15.24 14.605 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 15.24 11.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 15.24 16.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 15.24 16.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 15.24 16.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f4cafbae-9fa2-470c-94a2-13be73da6bd3")
-		)
-		(instances
-			(project "Ziess-Microsope-Controller_Main_board"
-				(path "/95dcf840-9c51-41a6-a651-184d1d08cccc/9a1edd20-d1dd-409b-a048-afb26cacd5cc"
-					(reference "#FLG06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 95.25 132.08 0)
+		(at 80.01 130.81 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -4652,7 +4688,7 @@
 		(fields_autoplaced yes)
 		(uuid "059a2902-e1f9-4f5a-aa0e-2fe6e3683bb1")
 		(property "Reference" "#PWR061"
-			(at 95.25 138.43 0)
+			(at 80.01 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4663,7 +4699,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 95.25 136.525 0)
+			(at 80.01 135.255 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4674,7 +4710,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 95.25 132.08 0)
+			(at 80.01 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4685,7 +4721,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.25 132.08 0)
+			(at 80.01 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4696,7 +4732,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 95.25 132.08 0)
+			(at 80.01 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4741,7 +4777,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "24"
+		(property "Value" "22"
 			(at 214.63 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5042,7 +5078,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDD")
-		(at 142.24 41.91 0)
+		(at 137.16 41.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5053,7 +5089,7 @@
 		(fields_autoplaced yes)
 		(uuid "111d08b5-b220-4af7-a89d-8f9421ef9789")
 		(property "Reference" "#PWR048"
-			(at 142.24 48.26 0)
+			(at 137.16 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5064,7 +5100,7 @@
 			)
 		)
 		(property "Value" "GNDD"
-			(at 142.24 45.72 0)
+			(at 137.16 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5075,7 +5111,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 142.24 41.91 0)
+			(at 137.16 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5086,7 +5122,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 41.91 0)
+			(at 137.16 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5097,7 +5133,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 142.24 41.91 0)
+			(at 137.16 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5280,7 +5316,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_Coaxial")
-		(at 82.55 113.03 0)
+		(at 67.31 113.03 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5291,7 +5327,7 @@
 		(dnp no)
 		(uuid "16b2460e-2a35-4c09-8f48-e5cd146c15c7")
 		(property "Reference" "J5"
-			(at 79.756 112.268 0)
+			(at 64.516 112.268 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5302,7 +5338,7 @@
 			)
 		)
 		(property "Value" "U.FL-R-SMT-1_10"
-			(at 80.01 114.554 0)
+			(at 64.77 114.554 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5313,7 +5349,7 @@
 			)
 		)
 		(property "Footprint" "Library:U.FL-R-SMT-1_10_"
-			(at 82.55 113.03 0)
+			(at 67.31 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5324,7 +5360,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 113.03 0)
+			(at 67.31 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5335,7 +5371,7 @@
 			)
 		)
 		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
-			(at 82.55 113.03 0)
+			(at 67.31 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5883,7 +5919,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "24"
+		(property "Value" "22"
 			(at 214.63 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6213,7 +6249,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 90.17 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -6687,7 +6723,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "24"
+		(property "Value" "22"
 			(at 123.19 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6741,6 +6777,91 @@
 			(project "Ziess-Microsope-Controller_Main_board"
 				(path "/95dcf840-9c51-41a6-a651-184d1d08cccc/9a1edd20-d1dd-409b-a048-afb26cacd5cc"
 					(reference "R50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Power_Protection:SP0502BAHT")
+		(at 80.01 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7507d98f-aa0c-4165-8767-703fe31c53cf")
+		(property "Reference" "D5"
+			(at 85.344 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SP0502BAHT"
+			(at 85.344 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 85.725 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.littelfuse.com/~/media/files/littelfuse/technical%20resources/documents/data%20sheets/sp05xxba.pdf"
+			(at 83.185 118.745 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TVS Diode Array, 5.5V Standoff, 2 Channels, SOT-23 package"
+			(at 80.01 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "9a3f29c7-00ff-4e67-b660-4623b1ce8a5c")
+		)
+		(pin "2"
+			(uuid "bec5cbd9-2414-4f86-b894-519e70dfb2ca")
+		)
+		(pin "1"
+			(uuid "4205f951-836f-4db8-88d6-bae8d02ad51c")
+		)
+		(instances
+			(project "Ziess-Microsope-Controller_Main_board"
+				(path "/95dcf840-9c51-41a6-a651-184d1d08cccc/9a1edd20-d1dd-409b-a048-afb26cacd5cc"
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -6851,7 +6972,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "24"
+		(property "Value" "22"
 			(at 123.19 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7072,6 +7193,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 114.3 34.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8a292dc6-2187-45a2-8eab-0f21b4ca62d7")
+		(property "Reference" "#FLG06"
+			(at 114.3 32.385 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 114.3 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 114.3 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a6a593e3-ed1e-498e-b0d9-03b08dfdda5a")
+		)
+		(instances
+			(project "Ziess-Microsope-Controller_Main_board"
+				(path "/95dcf840-9c51-41a6-a651-184d1d08cccc/9a1edd20-d1dd-409b-a048-afb26cacd5cc"
+					(reference "#FLG06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "74AHCT1G125_1")
 		(lib_id "74xGxx:74AHCT1G125")
 		(at 156.21 113.03 0)
@@ -7243,7 +7443,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 142.24 38.1 0)
+		(at 137.16 38.1 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -7254,7 +7454,7 @@
 		(dnp no)
 		(uuid "93876843-353b-4449-ae35-b060d35eb846")
 		(property "Reference" "C58"
-			(at 140.208 36.83 0)
+			(at 135.128 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7265,7 +7465,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 140.208 38.608 0)
+			(at 135.128 38.608 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7276,7 +7476,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 142.24 38.1 0)
+			(at 137.16 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7287,7 +7487,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 142.24 38.1 0)
+			(at 137.16 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7298,7 +7498,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 142.24 38.1 0)
+			(at 137.16 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7413,9 +7613,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:ESD9B3.3ST5G")
-		(at 95.25 124.46 270)
-		(mirror x)
+		(lib_id "power:PWR_FLAG")
+		(at 142.24 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7423,31 +7622,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9d6ee35a-13ba-44fa-be83-93a7bd05a213")
-		(property "Reference" "D5"
-			(at 92.71 123.1899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TPD1E10B06DYARQ1"
-			(at 92.71 125.7299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-523"
-			(at 95.25 124.46 0)
+		(fields_autoplaced yes)
+		(uuid "9de17dcd-bef3-4441-96e0-58d8d67c11d4")
+		(property "Reference" "#FLG07"
+			(at 142.24 42.545 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7457,8 +7635,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/ESD9B-D.PDF"
-			(at 95.25 124.46 0)
+		(property "Value" "PWR_FLAG"
+			(at 142.24 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7468,8 +7646,8 @@
 				)
 			)
 		)
-		(property "Description" "ESD protection diode, 3.3Vrwm, SOD-923"
-			(at 95.25 124.46 0)
+		(property "Footprint" ""
+			(at 142.24 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7479,16 +7657,35 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "dbdf3341-0807-4791-9c0a-db7beee63a7f")
+		(property "Datasheet" ""
+			(at 142.24 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 142.24 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "bdf57c87-e8b7-4889-a2fe-2e573695a403")
+			(uuid "29f5e7f1-df71-48ea-9696-4cea20c89eeb")
 		)
 		(instances
 			(project "Ziess-Microsope-Controller_Main_board"
 				(path "/95dcf840-9c51-41a6-a651-184d1d08cccc/9a1edd20-d1dd-409b-a048-afb26cacd5cc"
-					(reference "D5")
+					(reference "#FLG07")
 					(unit 1)
 				)
 			)
@@ -7496,7 +7693,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 82.55 119.38 0)
+		(at 67.31 119.38 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -7508,7 +7705,7 @@
 		(fields_autoplaced yes)
 		(uuid "a4f51303-9d60-441a-abfd-1c05b23d290c")
 		(property "Reference" "#PWR059"
-			(at 82.55 125.73 0)
+			(at 67.31 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7519,7 +7716,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 82.55 123.825 0)
+			(at 67.31 123.825 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7530,7 +7727,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 82.55 119.38 0)
+			(at 67.31 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7541,7 +7738,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 82.55 119.38 0)
+			(at 67.31 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7552,7 +7749,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 82.55 119.38 0)
+			(at 67.31 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8109,10 +8306,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "dc454f75-d339-4b10-b7d0-12b79194f435")
 		(property "Reference" "C63"
-			(at 165.1 139.7062 0)
+			(at 165.1 140.208 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8123,7 +8319,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 165.1 142.2462 0)
+			(at 165.354 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8133,7 +8329,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 167.64 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -8214,7 +8410,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 168.91 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8431,85 +8627,6 @@
 			(project "Ziess-Microsope-Controller_Main_board"
 				(path "/95dcf840-9c51-41a6-a651-184d1d08cccc/9a1edd20-d1dd-409b-a048-afb26cacd5cc"
 					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDD")
-		(at 15.24 16.51 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "efc3e879-365d-4ff9-b707-28dd61e00887")
-		(property "Reference" "#PWR046"
-			(at 15.24 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GNDD"
-			(at 15.24 20.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 15.24 16.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 15.24 16.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDD\" , digital ground"
-			(at 15.24 16.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "51a9bb33-87b3-4572-854a-549fd83f0e0e")
-		)
-		(instances
-			(project "Ziess-Microsope-Controller_Main_board"
-				(path "/95dcf840-9c51-41a6-a651-184d1d08cccc/9a1edd20-d1dd-409b-a048-afb26cacd5cc"
-					(reference "#PWR046")
 					(unit 1)
 				)
 			)

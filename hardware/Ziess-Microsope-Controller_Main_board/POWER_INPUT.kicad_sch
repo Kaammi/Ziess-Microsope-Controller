@@ -1269,28 +1269,30 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U1"
-				(at -30.48 15.24 0)
+			(property "Reference" "U"
+				(at -31.75 16.002 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left top)
 				)
 			)
 			(property "Value" "TPS24751RUVR"
-				(at 33.655 -13.97 0)
+				(at 25.4 -13.462 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left top)
 				)
 			)
 			(property "Footprint" "RUV(R-PVQFN-N36)"
-				(at 123.19 -190.17 0)
+				(at 123.19 -190.246 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1302,7 +1304,7 @@
 				)
 			)
 			(property "Datasheet" "http://www.ti.com/lit/gpn/TPS24751"
-				(at 124.46 -173.355 0)
+				(at 124.46 -173.482 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1325,7 +1327,7 @@
 				)
 			)
 			(property "Height" ""
-				(at 31.75 -394.92 0)
+				(at 31.75 -394.97 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1337,7 +1339,7 @@
 				)
 			)
 			(property "Manufacturer_Name" "Texas Instruments"
-				(at 31.75 -494.92 0)
+				(at 31.75 -495.046 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1349,7 +1351,7 @@
 				)
 			)
 			(property "Manufacturer_Part_Number" "TPS24751RUVR"
-				(at 31.75 -594.92 0)
+				(at 31.75 -594.868 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1361,7 +1363,7 @@
 				)
 			)
 			(property "Mouser Part Number" "595-TPS24751RUVR"
-				(at 31.75 -694.92 0)
+				(at 31.75 -694.944 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1373,7 +1375,7 @@
 				)
 			)
 			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS24751RUVR?qs=gNSudQoqUYCmaK%2Fm6Ay%2F6A%3D%3D"
-				(at 31.75 -794.92 0)
+				(at 31.75 -795.02 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1385,7 +1387,7 @@
 				)
 			)
 			(property "Arrow Part Number" "TPS24751RUVR"
-				(at 31.75 -894.92 0)
+				(at 31.75 -894.842 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1397,7 +1399,7 @@
 				)
 			)
 			(property "Arrow Price/Stock" "https://www.arrow.com/en/products/tps24751ruvr/texas-instruments?utm_currency=USD&region=nac"
-				(at 31.75 -994.92 0)
+				(at 31.75 -994.918 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1411,7 +1413,7 @@
 			(symbol "TPS24751RUVR_1_1"
 				(rectangle
 					(start -30.48 13.97)
-					(end 39.624 -12.446)
+					(end 39.116 -12.446)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -1655,7 +1657,7 @@
 					)
 				)
 				(pin passive line
-					(at 44.704 -7.62 180)
+					(at 44.45 -7.62 180)
 					(length 5.08)
 					(name "DRAIN_2"
 						(effects
@@ -1673,7 +1675,7 @@
 					)
 				)
 				(pin passive line
-					(at 44.704 -5.08 180)
+					(at 44.45 -5.08 180)
 					(length 5.08)
 					(name "DRAIN_3"
 						(effects
@@ -1691,7 +1693,7 @@
 					)
 				)
 				(pin passive line
-					(at 44.704 -2.54 180)
+					(at 44.45 -2.54 180)
 					(length 5.08)
 					(name "DRAIN_4"
 						(effects
@@ -1709,7 +1711,7 @@
 					)
 				)
 				(pin passive line
-					(at 44.704 1.27 180)
+					(at 44.45 1.27 180)
 					(length 5.08)
 					(name "DRAIN_5"
 						(effects
@@ -1727,7 +1729,7 @@
 					)
 				)
 				(pin passive line
-					(at 44.704 3.81 180)
+					(at 44.45 3.81 180)
 					(length 5.08)
 					(name "DRAIN_6"
 						(effects
@@ -2087,7 +2089,7 @@
 					)
 				)
 				(pin passive line
-					(at 44.704 6.35 180)
+					(at 44.45 6.35 180)
 					(length 5.08)
 					(name "DRAIN_8"
 						(effects
@@ -3410,6 +3412,12 @@
 		)
 	)
 	(junction
+		(at 241.3 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "02fd2aa5-0a2d-4ae4-a0b6-02e0c0209b5e")
+	)
+	(junction
 		(at 115.57 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3420,12 +3428,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0a349019-3007-45e2-94a1-a9d9fb2410e5")
-	)
-	(junction
-		(at 241.3 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0f152834-6627-4935-ab05-c69f0fcd4c69")
 	)
 	(junction
 		(at 91.44 114.3)
@@ -3458,16 +3460,16 @@
 		(uuid "12f1123e-da67-424d-994f-0adf8d026d1b")
 	)
 	(junction
+		(at 63.5 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1c41ce81-7f42-429d-8e77-def93a19bd48")
+	)
+	(junction
 		(at 256.54 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1e54d941-36a0-4449-9f6f-92eccc2527f1")
-	)
-	(junction
-		(at 241.3 78.74)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "206b0ebb-686f-434f-86ec-9f2f472a0955")
 	)
 	(junction
 		(at 115.57 66.04)
@@ -3647,7 +3649,13 @@
 		(at 241.3 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7278b7c4-7637-489b-a06e-9ac196ecd284")
+		(uuid "761b7dc2-c077-44c3-8f99-d1cc222eae03")
+	)
+	(junction
+		(at 276.86 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7a0710f0-f908-45ac-a567-d10747d26f5a")
 	)
 	(junction
 		(at 148.59 97.79)
@@ -3680,16 +3688,34 @@
 		(uuid "8a23b4ed-7bc8-4025-8f48-0f97c88507cf")
 	)
 	(junction
+		(at 241.3 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8f3b166a-8ca4-47bd-9d00-f8eee56363ba")
+	)
+	(junction
 		(at 106.68 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8f8d6aab-f2db-4aa3-9328-fc0d548e3ddd")
 	)
 	(junction
+		(at 241.3 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "914c6aa0-4811-4c8e-9df3-b58c5ba9306e")
+	)
+	(junction
 		(at 76.2 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "97f0a0de-d197-44f1-a2da-821c16962fab")
+	)
+	(junction
+		(at 241.3 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9b14c33d-1acd-46c2-9e53-a005f1767f00")
 	)
 	(junction
 		(at 201.93 96.52)
@@ -3746,12 +3772,6 @@
 		(uuid "caa5bf4b-a392-41c1-af5e-553806e77f7f")
 	)
 	(junction
-		(at 241.3 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ce4c17b7-8052-46c2-b067-07c0c0786fd6")
-	)
-	(junction
 		(at 142.24 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3798,12 +3818,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ef2ffc90-36e7-43b3-a08d-afdc470ef9c8")
-	)
-	(junction
-		(at 241.3 67.31)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ef4619c1-10fc-407d-bb8d-404b289873a0")
 	)
 	(junction
 		(at 66.04 34.29)
@@ -3935,6 +3949,16 @@
 	)
 	(wire
 		(pts
+			(xy 241.3 76.2) (xy 241.3 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "062db642-33dd-45a2-85f7-0c0566334d8e")
+	)
+	(wire
+		(pts
 			(xy 154.94 69.85) (xy 127 69.85)
 		)
 		(stroke
@@ -3985,16 +4009,6 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 72.39) (xy 241.3 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c0ebe30-3555-4265-998a-2a937d708efc")
-	)
-	(wire
-		(pts
 			(xy 63.5 146.05) (xy 63.5 144.78)
 		)
 		(stroke
@@ -4015,16 +4029,6 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 81.28) (xy 241.3 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "101f4fd4-2e83-4ee5-8de5-d638c41ae88f")
-	)
-	(wire
-		(pts
 			(xy 193.04 41.91) (xy 193.04 54.61)
 		)
 		(stroke
@@ -4032,16 +4036,6 @@
 			(type default)
 		)
 		(uuid "10535f96-de53-4a68-9412-8a13748c9ea4")
-	)
-	(wire
-		(pts
-			(xy 241.3 78.74) (xy 241.3 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13e71b03-0bef-468d-b17b-cb066f2cbbe2")
 	)
 	(wire
 		(pts
@@ -4215,6 +4209,16 @@
 	)
 	(wire
 		(pts
+			(xy 234.95 69.85) (xy 241.3 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2eb21e00-f34f-4739-97ad-f89b99674485")
+	)
+	(wire
+		(pts
 			(xy 142.24 34.29) (xy 179.07 34.29)
 		)
 		(stroke
@@ -4335,6 +4339,16 @@
 	)
 	(wire
 		(pts
+			(xy 234.95 76.2) (xy 241.3 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43a97260-651c-4b80-9d4e-f5a0f630ee24")
+	)
+	(wire
+		(pts
 			(xy 148.59 78.74) (xy 154.94 78.74)
 		)
 		(stroke
@@ -4345,6 +4359,16 @@
 	)
 	(wire
 		(pts
+			(xy 241.3 72.39) (xy 241.3 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4427c9ae-4f66-43b5-ac6a-04b723fb40fd")
+	)
+	(wire
+		(pts
 			(xy 54.61 152.4) (xy 54.61 156.21)
 		)
 		(stroke
@@ -4352,16 +4376,6 @@
 			(type default)
 		)
 		(uuid "45175215-1929-4fcd-92b7-2ac22dc5f7e5")
-	)
-	(wire
-		(pts
-			(xy 235.204 78.74) (xy 241.3 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45a0b994-1c6e-436c-a1b9-08a8a087999b")
 	)
 	(wire
 		(pts
@@ -4392,6 +4406,16 @@
 			(type default)
 		)
 		(uuid "486cee18-e0ba-4b0b-8023-dae4f7ecc798")
+	)
+	(wire
+		(pts
+			(xy 276.86 34.29) (xy 271.78 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b88e6cf-a543-4459-96f7-ff5f33e91052")
 	)
 	(wire
 		(pts
@@ -4555,16 +4579,6 @@
 	)
 	(wire
 		(pts
-			(xy 235.204 81.28) (xy 241.3 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "658271d0-93ab-46de-9146-0bcf755a56e9")
-	)
-	(wire
-		(pts
 			(xy 156.21 45.72) (xy 161.29 45.72)
 		)
 		(stroke
@@ -4585,7 +4599,7 @@
 	)
 	(wire
 		(pts
-			(xy 271.78 33.02) (xy 271.78 34.29)
+			(xy 276.86 33.02) (xy 276.86 34.29)
 		)
 		(stroke
 			(width 0)
@@ -4675,6 +4689,16 @@
 	)
 	(wire
 		(pts
+			(xy 234.95 81.28) (xy 241.3 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f5c762e-96d6-4399-bf97-03cc946e3358")
+	)
+	(wire
+		(pts
 			(xy 91.44 114.3) (xy 96.52 114.3)
 		)
 		(stroke
@@ -4712,16 +4736,6 @@
 			(type default)
 		)
 		(uuid "73910454-11a8-49ec-868f-3739bf9305ac")
-	)
-	(wire
-		(pts
-			(xy 241.3 69.85) (xy 241.3 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73feba6f-6bcb-4891-8b1c-189ebfa5219e")
 	)
 	(wire
 		(pts
@@ -4765,16 +4779,6 @@
 	)
 	(wire
 		(pts
-			(xy 235.204 67.31) (xy 241.3 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7a0a80e8-796b-4184-9d1d-efe19e39025d")
-	)
-	(wire
-		(pts
 			(xy 207.01 50.8) (xy 207.01 54.61)
 		)
 		(stroke
@@ -4792,6 +4796,16 @@
 			(type default)
 		)
 		(uuid "7e7110ea-dff0-4942-9f2f-2b237d9c56ed")
+	)
+	(wire
+		(pts
+			(xy 63.5 162.56) (xy 63.5 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f993874-762a-40c1-a4db-60b36fb3303b")
 	)
 	(wire
 		(pts
@@ -4845,16 +4859,6 @@
 	)
 	(wire
 		(pts
-			(xy 276.86 34.29) (xy 271.78 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8905fa03-8203-48f9-a008-c1526c49f567")
-	)
-	(wire
-		(pts
 			(xy 25.4 66.04) (xy 36.83 66.04)
 		)
 		(stroke
@@ -4905,7 +4909,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 67.31) (xy 241.3 41.91)
+			(xy 241.3 41.91) (xy 241.3 67.31)
 		)
 		(stroke
 			(width 0)
@@ -4965,7 +4969,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 163.83) (xy 63.5 157.48)
+			(xy 63.5 163.83) (xy 63.5 162.56)
 		)
 		(stroke
 			(width 0)
@@ -5165,16 +5169,6 @@
 	)
 	(wire
 		(pts
-			(xy 235.204 72.39) (xy 241.3 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad945ec3-b2d0-423d-80b3-9f32a8c5e2bb")
-	)
-	(wire
-		(pts
 			(xy 148.59 62.23) (xy 148.59 78.74)
 		)
 		(stroke
@@ -5195,7 +5189,7 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 76.2) (xy 241.3 72.39)
+			(xy 241.3 67.31) (xy 241.3 69.85)
 		)
 		(stroke
 			(width 0)
@@ -5252,6 +5246,16 @@
 			(type default)
 		)
 		(uuid "b504f979-afd8-40ff-8426-3fc02712e540")
+	)
+	(wire
+		(pts
+			(xy 234.95 72.39) (xy 241.3 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b54e2630-df24-40c7-b91e-c1175964ec07")
 	)
 	(wire
 		(pts
@@ -5315,6 +5319,16 @@
 	)
 	(wire
 		(pts
+			(xy 241.3 69.85) (xy 241.3 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc913b35-2e70-4028-abe7-95678ebab79e")
+	)
+	(wire
+		(pts
 			(xy 271.78 82.55) (xy 271.78 34.29)
 		)
 		(stroke
@@ -5365,16 +5379,6 @@
 	)
 	(wire
 		(pts
-			(xy 235.204 76.2) (xy 241.3 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c3a4b5af-083f-4a24-9389-3aae40cccc0b")
-	)
-	(wire
-		(pts
 			(xy 179.07 34.29) (xy 179.07 40.64)
 		)
 		(stroke
@@ -5382,6 +5386,16 @@
 			(type default)
 		)
 		(uuid "c56841d5-7c24-44fb-88a1-33dd039cc1fe")
+	)
+	(wire
+		(pts
+			(xy 241.3 78.74) (xy 241.3 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c65a3cd9-f6cb-40e1-8d84-ba78f207f021")
 	)
 	(wire
 		(pts
@@ -5565,7 +5579,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 163.83) (xy 63.5 163.83)
+			(xy 76.2 162.56) (xy 63.5 162.56)
 		)
 		(stroke
 			(width 0)
@@ -5615,7 +5629,27 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 153.67) (xy 76.2 163.83)
+			(xy 234.95 67.31) (xy 241.3 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed2bb65e-547a-4180-9eaf-e3da3f314f6b")
+	)
+	(wire
+		(pts
+			(xy 234.95 78.74) (xy 241.3 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edfdad03-e9f0-4fcc-9d35-0cbfce409369")
+	)
+	(wire
+		(pts
+			(xy 76.2 153.67) (xy 76.2 162.56)
 		)
 		(stroke
 			(width 0)
@@ -5642,16 +5676,6 @@
 			(type default)
 		)
 		(uuid "f04c0d2e-4b87-4e4c-8316-02f22b8ee696")
-	)
-	(wire
-		(pts
-			(xy 235.204 69.85) (xy 241.3 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f0daa66a-d752-46f9-9594-2a32c29a3510")
 	)
 	(wire
 		(pts
@@ -5899,7 +5923,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47uf"
+		(property "Value" "47uF"
 			(at 254 86.3662 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5991,7 +6015,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Library:PTS526SM15SMTR2LFS"
+		(property "Footprint" "Library:SKRKAEE010"
 			(at 91.44 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6355,279 +6379,6 @@
 			(project "Ziess-Microsope-Controller_Main_board"
 				(path "/95dcf840-9c51-41a6-a651-184d1d08cccc/574cc6dd-7261-4d64-9e81-9fb2a2b614cb"
 					(reference "#PWR05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Library:TPS24751RUVR")
-		(at 190.5 73.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "43ca0dee-0898-45ac-935b-3a80eeec6926")
-		(property "Reference" "U1"
-			(at 160.02 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TPS24751RUVR"
-			(at 223.774 87.376 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Library:TPS24751RUVR"
-			(at 313.69 263.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/gpn/TPS24751"
-			(at 314.96 247.015 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "18V, 12A, 3m eFuse with IMON and PG"
-			(at 267.97 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" ""
-			(at 222.25 468.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Texas Instruments"
-			(at 222.25 568.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "TPS24751RUVR"
-			(at 222.25 668.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "595-TPS24751RUVR"
-			(at 222.25 768.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS24751RUVR?qs=gNSudQoqUYCmaK%2Fm6Ay%2F6A%3D%3D"
-			(at 222.25 868.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" "TPS24751RUVR"
-			(at 222.25 968.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/tps24751ruvr/texas-instruments?utm_currency=USD&region=nac"
-			(at 222.25 1068.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "17"
-			(uuid "c86724b9-cd80-40b8-94fd-0a27a48cb0ac")
-		)
-		(pin "16"
-			(uuid "373b9417-a1a2-4f44-a021-221333499aa5")
-		)
-		(pin "36"
-			(uuid "783f97dc-44b8-419f-8679-84bf413e6be1")
-		)
-		(pin "21"
-			(uuid "90525fae-aaa1-4109-90d6-1e8ced3cb446")
-		)
-		(pin "25"
-			(uuid "6b5394e4-5694-4155-9a7e-beb5cc921e9a")
-		)
-		(pin "20"
-			(uuid "cde92996-c74c-48cf-b00c-a5e14cf79151")
-		)
-		(pin "26"
-			(uuid "4ba9a65e-bd89-4554-ae4b-3a02166e4768")
-		)
-		(pin "18"
-			(uuid "9fd6aa3f-acbf-4c28-bb76-9ce218ba4112")
-		)
-		(pin "27"
-			(uuid "f6351f35-adb7-47c0-9c4a-0bf0ecd96c80")
-		)
-		(pin "30"
-			(uuid "97ff70f2-db66-4f37-a57e-2ece495dfde2")
-		)
-		(pin "24"
-			(uuid "d2ac5bd6-f026-455a-b58d-210415bd41c4")
-		)
-		(pin "37"
-			(uuid "c6c08fd0-e0ba-4c47-b421-2a1857c24ba6")
-		)
-		(pin "19"
-			(uuid "dcd31214-77f2-4727-91bf-d2439d023067")
-		)
-		(pin "31"
-			(uuid "8bb12766-af17-42e9-bfdc-a8a611c3045e")
-		)
-		(pin "38"
-			(uuid "63e534dd-b540-4616-ab4d-88cba05ed67d")
-		)
-		(pin "23"
-			(uuid "7b84d24d-b76a-4d02-a1fc-e2e8f9be13ad")
-		)
-		(pin "22"
-			(uuid "88bbc891-520d-4431-b5ff-d185e2e18aa8")
-		)
-		(pin "29"
-			(uuid "3f9f0160-981e-4685-9406-bba1516ac32e")
-		)
-		(pin "33"
-			(uuid "44fd5b36-d961-4cfa-9b87-a39f420379eb")
-		)
-		(pin "34"
-			(uuid "9faa7925-3aa8-4059-b938-bf76da15446c")
-		)
-		(pin "32"
-			(uuid "f4116928-3687-458b-9d28-6f467e3625ba")
-		)
-		(pin "28"
-			(uuid "5b6cc3dc-dbee-4c9f-8f77-2bbbbb430ef0")
-		)
-		(pin "35"
-			(uuid "d87f3888-0871-4fc8-a603-9b90c31ff10c")
-		)
-		(pin "5"
-			(uuid "78b9b451-82a7-4010-94df-67a155189e6b")
-		)
-		(pin "2"
-			(uuid "9a7dad06-7250-4dc2-b4d3-9359cbdd5310")
-		)
-		(pin "4"
-			(uuid "97839eb4-9cfa-4644-9b3b-bd39712997ad")
-		)
-		(pin "6"
-			(uuid "cbc88693-98b7-4f7d-850e-5d1fd1320248")
-		)
-		(pin "7"
-			(uuid "e95b5d60-c702-42c6-a214-0ff7549056b8")
-		)
-		(pin "3"
-			(uuid "993eb9d2-c85c-4d2c-99af-1614e407f20e")
-		)
-		(pin "9"
-			(uuid "0ad9e34a-489c-4177-bd41-3e2e50153301")
-		)
-		(pin "8"
-			(uuid "e077dee6-b350-495e-a898-08132fb3d08c")
-		)
-		(pin "10"
-			(uuid "bc79cd45-4e8b-438f-a2c5-51c772aa54de")
-		)
-		(pin "11"
-			(uuid "d8ddf08e-ddc3-4786-9e3c-028884e4a54b")
-		)
-		(pin "12"
-			(uuid "3e56417a-f610-4642-99a0-1bc0e5060bdf")
-		)
-		(pin "13"
-			(uuid "c80a1b78-42db-4fe8-b6d1-e6e7d33b391f")
-		)
-		(pin "14"
-			(uuid "35df9167-2939-433c-adb5-b3e8d59c5cf8")
-		)
-		(pin "1"
-			(uuid "dd2da074-f0b5-4076-99a0-9459fe46dc39")
-		)
-		(pin "15"
-			(uuid "9bd4702b-f43f-4a61-89d1-ed93d08765cb")
-		)
-		(instances
-			(project "Ziess-Microsope-Controller_Main_board"
-				(path "/95dcf840-9c51-41a6-a651-184d1d08cccc/574cc6dd-7261-4d64-9e81-9fb2a2b614cb"
-					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -8447,7 +8198,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47uf"
+		(property "Value" "47uF"
 			(at 269.24 86.3662 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9418,6 +9169,279 @@
 		)
 	)
 	(symbol
+		(lib_id "Library:TPS24751RUVR")
+		(at 190.5 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f56e8596-8b13-4f15-bce5-b3c815d49c64")
+		(property "Reference" "U1"
+			(at 161.29 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS24751RUVR"
+			(at 222.758 87.884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Library:TPS24751RUVR"
+			(at 313.69 263.906 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/TPS24751"
+			(at 314.96 247.142 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "18V, 12A, 3m eFuse with IMON and PG"
+			(at 267.97 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 222.25 468.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "Texas Instruments"
+			(at 222.25 568.706 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "TPS24751RUVR"
+			(at 222.25 668.528 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "595-TPS24751RUVR"
+			(at 222.25 768.604 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/TPS24751RUVR?qs=gNSudQoqUYCmaK%2Fm6Ay%2F6A%3D%3D"
+			(at 222.25 868.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Part Number" "TPS24751RUVR"
+			(at 222.25 968.502 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/tps24751ruvr/texas-instruments?utm_currency=USD&region=nac"
+			(at 222.25 1068.578 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "21"
+			(uuid "7457e9ac-7b40-4dd2-8b1d-5dee4569c896")
+		)
+		(pin "13"
+			(uuid "b64ba09e-259c-4075-99e0-9d09f4f7b996")
+		)
+		(pin "11"
+			(uuid "5b11806c-611c-485b-9acc-88ad11c5824e")
+		)
+		(pin "4"
+			(uuid "2d8fac2a-748f-48ef-a70e-d2587f2da026")
+		)
+		(pin "15"
+			(uuid "bfb44c6d-df65-4da8-8bd3-e7d74c51b632")
+		)
+		(pin "1"
+			(uuid "39e577f7-ff8a-439d-b1ea-972bd36811a8")
+		)
+		(pin "8"
+			(uuid "be323702-0896-4375-903c-2fbdd28f76f5")
+		)
+		(pin "16"
+			(uuid "2f3c4acc-42fc-447f-ae65-dab4dd133769")
+		)
+		(pin "17"
+			(uuid "974af2c1-2aa8-4323-ab59-694a544a642b")
+		)
+		(pin "34"
+			(uuid "fbfd0710-6d77-475d-8b0b-33ea7e7c495b")
+		)
+		(pin "10"
+			(uuid "63958997-3338-4a86-8d99-dab4f034b7ac")
+		)
+		(pin "2"
+			(uuid "b04ee609-6ad6-4412-858c-f62b88f77532")
+		)
+		(pin "7"
+			(uuid "a54a4a4d-f384-428d-a51c-c2c545cbf056")
+		)
+		(pin "32"
+			(uuid "3d6c6078-a288-4345-95cd-499b41e092ea")
+		)
+		(pin "24"
+			(uuid "11843ed1-23e1-49fe-8565-9bbe9b438ad8")
+		)
+		(pin "31"
+			(uuid "4a596066-5eb5-4a3a-b781-aa16f39aaefe")
+		)
+		(pin "25"
+			(uuid "cee7e69a-2f5f-4a5c-aa65-3334a56c1747")
+		)
+		(pin "33"
+			(uuid "0cb35af4-4608-4f4a-bb3d-115b54f1e50a")
+		)
+		(pin "5"
+			(uuid "930dab69-b38c-4b57-a6e2-763edc1caaa0")
+		)
+		(pin "36"
+			(uuid "42d0aa7b-0d39-4f3a-9c49-c90a648c0711")
+		)
+		(pin "14"
+			(uuid "7a120066-99a8-48bc-940f-ced5c73f2008")
+		)
+		(pin "23"
+			(uuid "b6c35cc9-5972-41da-913e-5902b564d1bf")
+		)
+		(pin "26"
+			(uuid "6d9e76fc-db96-4293-8ed2-a7191360a6c8")
+		)
+		(pin "6"
+			(uuid "add10e65-2cfc-49c1-abe9-f3eb40f29427")
+		)
+		(pin "12"
+			(uuid "1288aa54-2cb9-40ae-a1b2-7ea6d35e4741")
+		)
+		(pin "19"
+			(uuid "56f3953a-784a-4df5-bc8d-10d5125abc0e")
+		)
+		(pin "9"
+			(uuid "5efff558-415f-44f1-bdd4-ad5f2e398ac4")
+		)
+		(pin "3"
+			(uuid "faaa19ea-163d-4010-a09f-468162cd88a4")
+		)
+		(pin "18"
+			(uuid "0e8251ea-ac0e-4695-be11-3c6a97bf2b58")
+		)
+		(pin "20"
+			(uuid "c7f4c932-8f51-4044-bbc7-b0a06c7c821d")
+		)
+		(pin "22"
+			(uuid "32ad5f16-60dd-48a4-8aaf-3cde01c4468d")
+		)
+		(pin "35"
+			(uuid "edb62741-b159-4f69-8f70-42441e0da3d5")
+		)
+		(pin "38"
+			(uuid "8e643df9-cbfb-4944-8e93-dd7e83ca846d")
+		)
+		(pin "28"
+			(uuid "137701c7-4a70-4335-ab25-54c68a216190")
+		)
+		(pin "27"
+			(uuid "c5f05bad-45cf-48b9-b3c2-589762a6647c")
+		)
+		(pin "30"
+			(uuid "12d97ecb-7f65-49f9-8348-9b59d74dd4ec")
+		)
+		(pin "29"
+			(uuid "e8260c06-74ec-4eee-a061-f0fdfc2a66e1")
+		)
+		(pin "37"
+			(uuid "fee6b98c-f891-4d2f-95e7-8b387116f8fb")
+		)
+		(instances
+			(project "Ziess-Microsope-Controller_Main_board"
+				(path "/95dcf840-9c51-41a6-a651-184d1d08cccc/574cc6dd-7261-4d64-9e81-9fb2a2b614cb"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Diode:SMF5V0A")
 		(at 50.8 82.55 270)
 		(unit 1)
@@ -9580,7 +9604,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 271.78 33.02 0)
+		(at 276.86 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9590,7 +9614,7 @@
 		(dnp no)
 		(uuid "f893b553-5bf0-43d8-9674-872e3336e48a")
 		(property "Reference" "#PWR02"
-			(at 271.78 36.83 0)
+			(at 276.86 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9601,7 +9625,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 271.78 28.575 0)
+			(at 276.86 28.575 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9611,7 +9635,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 271.78 33.02 0)
+			(at 276.86 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9622,7 +9646,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 271.78 33.02 0)
+			(at 276.86 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9633,7 +9657,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 271.78 33.02 0)
+			(at 276.86 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9668,7 +9692,7 @@
 		(dnp no)
 		(uuid "fad82529-f4d2-4f33-946d-846db7365b3c")
 		(property "Reference" "R12"
-			(at 178.054 108.458 0)
+			(at 179.07 108.458 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

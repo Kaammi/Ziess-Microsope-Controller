@@ -2985,7 +2985,7 @@
 				)
 			)
 			(pin passive line
-				(at 44.196 -7.62 180)
+				(at 44.45 -7.62 180)
 				(length 5.08)
 				(name "DRAIN_2"
 					(effects
@@ -3003,7 +3003,7 @@
 				)
 			)
 			(pin passive line
-				(at 44.196 -5.08 180)
+				(at 44.45 -5.08 180)
 				(length 5.08)
 				(name "DRAIN_3"
 					(effects
@@ -3021,7 +3021,7 @@
 				)
 			)
 			(pin passive line
-				(at 44.196 -2.54 180)
+				(at 44.45 -2.54 180)
 				(length 5.08)
 				(name "DRAIN_4"
 					(effects
@@ -3039,7 +3039,7 @@
 				)
 			)
 			(pin passive line
-				(at 44.196 1.27 180)
+				(at 44.45 1.27 180)
 				(length 5.08)
 				(name "DRAIN_5"
 					(effects
@@ -3057,7 +3057,7 @@
 				)
 			)
 			(pin passive line
-				(at 44.196 3.81 180)
+				(at 44.45 3.81 180)
 				(length 5.08)
 				(name "DRAIN_6"
 					(effects
@@ -3417,7 +3417,7 @@
 				)
 			)
 			(pin passive line
-				(at 44.196 6.35 180)
+				(at 44.45 6.35 180)
 				(length 5.08)
 				(name "DRAIN_8"
 					(effects
