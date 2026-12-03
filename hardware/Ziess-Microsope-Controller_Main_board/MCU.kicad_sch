@@ -11835,9 +11835,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "13000535-49aa-419f-992f-baaf56e8a0d1")
 		(property "Reference" "SW3"
@@ -13822,7 +13822,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10pf"
+		(property "Value" "12pf"
 			(at 100.33 112.522 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14950,7 +14950,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10pf"
+		(property "Value" "12pf"
 			(at 72.136 112.776 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16028,7 +16028,7 @@
 				)
 			)
 		)
-		(property "Value" "Crystal_Small"
+		(property "Value" "16 MHz X322516MLB4SI"
 			(at 86.36 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16427,7 +16427,7 @@
 				)
 			)
 		)
-		(property "Value" "FCM1608KF-601T05"
+		(property "Value" "GZ1608D601TF"
 			(at 198.12 38.1 90)
 			(show_name no)
 			(do_not_autoplace no)

@@ -3807,7 +3807,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470pF"
+		(property "Value" "220pF"
 			(at 220.345 106.045 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3892,7 +3892,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470pF"
+		(property "Value" "220pF"
 			(at 230.505 106.045 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4398,7 +4398,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470pF"
+		(property "Value" "220pF"
 			(at 200.025 106.045 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4642,9 +4642,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "35779998-82f3-48d1-8fcc-4d74022a8f7e")
 		(property "Reference" "R74"
@@ -5597,7 +5597,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470pF"
+		(property "Value" "220pF"
 			(at 210.185 106.045 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5666,9 +5666,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "90299bbf-ae0c-4e07-a917-e96c142e0b24")
 		(property "Reference" "C69"
@@ -5834,9 +5834,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "9c79d445-9835-49e6-9bb5-3cded422c7f4")
 		(property "Reference" "C67"
@@ -6256,9 +6256,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "aee72eef-6b87-4b49-846c-b53c36f3862b")
 		(property "Reference" "C68"
@@ -7591,9 +7591,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "eefe1ecf-ac7f-464c-a442-9a3c5539f958")
 		(property "Reference" "R73"
@@ -7927,9 +7927,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "f353bf97-f584-41ec-bf95-98dc3a70db54")
 		(property "Reference" "C70"

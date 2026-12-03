@@ -698,7 +698,7 @@
           "show": false
         }
       ],
-      "filter_string": "",
+      "filter_string": "R191",
       "group_symbols": true,
       "include_excluded_from_bom": true,
       "name": "",
@@ -754,7 +754,7 @@
         "uuid": "95dcf840-9c51-41a6-a651-184d1d08cccc"
       }
     ],
-    "used_designators": "U26-28",
+    "used_designators": "U26-28,D25",
     "variants": []
   },
   "sheets": [

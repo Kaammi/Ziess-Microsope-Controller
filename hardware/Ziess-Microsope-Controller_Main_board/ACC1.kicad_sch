@@ -9861,7 +9861,7 @@
 				)
 			)
 		)
-		(property "Value" "GREEN"
+		(property "Value" "WHITE"
 			(at 221.234 73.914 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10134,7 +10134,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1.65k"
+		(property "Value" "1.5k"
 			(at 169.164 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)

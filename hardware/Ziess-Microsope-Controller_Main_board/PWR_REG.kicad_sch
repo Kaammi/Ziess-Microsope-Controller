@@ -3693,7 +3693,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 80.01 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -3989,9 +3989,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "283128db-6df9-4998-ba17-c1b6d70b91ab")
 		(property "Reference" "R20"
@@ -4097,7 +4097,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 69.85 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -4312,9 +4312,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "35720a1b-d075-4a38-8499-d5ec197a02ba")
 		(property "Reference" "L1"
@@ -4823,7 +4823,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "19.1k"
+		(property "Value" "2.2k"
 			(at 227.33 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4970,9 +4970,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "5c539a3a-5a26-477c-9e6e-49682f6df4fc")
 		(property "Reference" "C18"
@@ -5067,7 +5067,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "12k"
 			(at 227.33 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5160,7 +5160,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 184.15 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -5554,7 +5554,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "19.1k"
+		(property "Value" "10k"
 			(at 152.4 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5714,7 +5714,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "51.1"
+		(property "Value" "49.9"
 			(at 227.33 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6053,7 +6053,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "120pF"
+		(property "Value" "100pF"
 			(at 143.51 75.565 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6355,9 +6355,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "b0fd00f4-adcf-4771-b0c4-78453ae4266e")
 		(property "Reference" "C11"
@@ -6596,9 +6596,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "b5edb934-f846-4a6b-aebd-4b7ad36bb4c8")
 		(property "Reference" "C12"
@@ -7093,7 +7093,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF"
+		(property "Value" "100uF"
 			(at 237.49 135.3438 0)
 			(show_name no)
 			(do_not_autoplace no)

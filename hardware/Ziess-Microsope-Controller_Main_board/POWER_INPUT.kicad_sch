@@ -5907,9 +5907,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "14e821e1-072b-4dad-8228-b0ec3f458241")
 		(property "Reference" "C138"
@@ -6472,9 +6472,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "49b436ef-4be2-47dd-9289-d12902f82c07")
 		(property "Reference" "R3"
@@ -6709,9 +6709,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "5fca61ab-e886-48a3-b2b3-e47bf751682c")
 		(property "Reference" "R11"
@@ -6871,9 +6871,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "61b79097-7952-4803-9b80-6df29e543e17")
 		(property "Reference" "D3"
@@ -7045,7 +7045,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "12k"
 			(at 116.84 83.566 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7608,7 +7608,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BSS84"
+		(property "Value" "AO3401A"
 			(at 64.262 142.24 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7761,9 +7761,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "9114e5ba-1c50-461c-ba24-7bdd5f799c5a")
 		(property "Reference" "C4"
@@ -7945,7 +7945,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "51.1"
+		(property "Value" "49.9"
 			(at 133.604 50.546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8106,7 +8106,7 @@
 				)
 			)
 		)
-		(property "Value" "GREEN"
+		(property "Value" "WHITE"
 			(at 164.465 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8182,9 +8182,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "aaa19887-ce96-4f3a-ba8a-dff307740a7e")
 		(property "Reference" "C146"
@@ -8680,9 +8680,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "c50f912f-3db3-4c54-a247-f5c6eb9531c7")
 		(property "Reference" "C5"
@@ -8777,7 +8777,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "130k"
+		(property "Value" "200k"
 			(at 116.84 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9109,7 +9109,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "15k"
+		(property "Value" "22k"
 			(at 116.84 108.966 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9447,9 +9447,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f65a2b9d-95a8-4685-9dba-d4611532b552")
@@ -9686,9 +9686,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "fad82529-f4d2-4f33-946d-846db7365b3c")
 		(property "Reference" "R12"
@@ -9795,7 +9795,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 91.44 54.61 0)
 			(hide yes)
 			(show_name no)

@@ -3730,7 +3730,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 87.63) (xy 175.26 87.63)
+			(xy 153.67 87.63) (xy 179.07 87.63)
 		)
 		(stroke
 			(width 0)
@@ -3740,7 +3740,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 113.03) (xy 184.15 113.03)
+			(xy 184.15 113.03) (xy 187.96 113.03)
 		)
 		(stroke
 			(width 0)
@@ -3790,7 +3790,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 151.13) (xy 175.26 151.13)
+			(xy 168.91 151.13) (xy 179.07 151.13)
 		)
 		(stroke
 			(width 0)
@@ -3920,7 +3920,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 113.03) (xy 175.26 113.03)
+			(xy 171.45 113.03) (xy 179.07 113.03)
 		)
 		(stroke
 			(width 0)
@@ -4430,7 +4430,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 151.13) (xy 180.34 151.13)
+			(xy 189.23 151.13) (xy 184.15 151.13)
 		)
 		(stroke
 			(width 0)
@@ -4450,7 +4450,7 @@
 	)
 	(wire
 		(pts
-			(xy 180.34 87.63) (xy 184.15 87.63)
+			(xy 184.15 87.63) (xy 187.96 87.63)
 		)
 		(stroke
 			(width 0)
@@ -4610,7 +4610,7 @@
 	)
 	(hierarchical_label "SYNC_OUT"
 		(shape input)
-		(at 184.15 113.03 0)
+		(at 187.96 113.03 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4621,7 +4621,7 @@
 	)
 	(hierarchical_label "SYNC_DIR"
 		(shape input)
-		(at 184.15 87.63 0)
+		(at 187.96 87.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4654,7 +4654,7 @@
 	)
 	(hierarchical_label "SYNC_IN"
 		(shape output)
-		(at 185.42 151.13 0)
+		(at 189.23 151.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5321,9 +5321,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "16b2460e-2a35-4c09-8f48-e5cd146c15c7")
 		(property "Reference" "J5"
@@ -5421,7 +5421,7 @@
 				)
 			)
 		)
-		(property "Value" "BLM21PG221SN1D"
+		(property "Value" "GZ2012D601TF"
 			(at 99.06 31.75 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5486,9 +5486,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "202a6b3d-354f-4d63-ba7a-280358e48525")
 		(property "Reference" "R58"
@@ -5568,9 +5568,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "33bcee32-1e45-468a-a72b-fd5794c41498")
 		(property "Reference" "U7"
@@ -5821,13 +5821,13 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "4026aa27-49c7-4be8-88d9-b289a7461d39")
 		(property "Reference" "R57"
-			(at 108.966 123.444 0)
+			(at 108.712 123.444 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5838,7 +5838,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 108.712 125.476 0)
+			(at 109.474 125.476 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6382,9 +6382,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "57b27ec5-8587-4892-b7a4-eb40c4e0e870")
 		(property "Reference" "R54"
@@ -6620,18 +6620,18 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 177.8 87.63 270)
+		(at 181.61 87.63 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "6b3f5f81-8a3e-4568-879e-9a5ff24b24be")
 		(property "Reference" "R53"
-			(at 175.26 85.852 90)
+			(at 179.578 85.598 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6642,7 +6642,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 177.292 89.662 90)
+			(at 181.102 89.662 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6653,7 +6653,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 177.8 87.63 0)
+			(at 181.61 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6664,7 +6664,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 177.8 87.63 0)
+			(at 181.61 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6675,7 +6675,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 177.8 87.63 0)
+			(at 181.61 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6788,9 +6788,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "7507d98f-aa0c-4165-8767-703fe31c53cf")
 		(property "Reference" "D5"
@@ -6869,18 +6869,18 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 177.8 151.13 270)
+		(at 181.61 151.13 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "79fcbbca-2780-44a6-97f7-974a280e0847")
 		(property "Reference" "R59"
-			(at 175.26 149.352 90)
+			(at 179.07 149.352 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6891,7 +6891,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 177.292 153.162 90)
+			(at 181.102 153.162 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6902,7 +6902,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 177.8 151.13 0)
+			(at 181.61 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6913,7 +6913,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 177.8 151.13 0)
+			(at 181.61 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6924,7 +6924,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 177.8 151.13 0)
+			(at 181.61 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7279,9 +7279,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "8c01cf36-cad3-49c2-89a5-c974b8f775c4")
 		(property "Reference" "U8"
@@ -7529,9 +7529,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "9c6be62f-5a0b-4980-a06c-5d3e27b4c385")
 		(property "Reference" "U9"
@@ -7778,9 +7778,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "a63d9440-42b5-421c-bdab-e69cff3fe303")
 		(property "Reference" "R55"
@@ -7939,9 +7939,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "be989286-2734-4979-addf-5d7618105cb8")
 		(property "Reference" "U6"
@@ -8302,9 +8302,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "dc454f75-d339-4b10-b7d0-12b79194f435")
 		(property "Reference" "C63"
@@ -8383,9 +8383,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "deb8a5d4-3656-4396-9790-d052d8053334")
 		(property "Reference" "C62"
@@ -8634,18 +8634,18 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 177.8 113.03 270)
+		(at 181.61 113.03 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "ff7e83fd-5987-4fd8-bf05-cbc32503719f")
 		(property "Reference" "R56"
-			(at 175.26 111.252 90)
+			(at 179.578 110.998 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8656,7 +8656,7 @@
 			)
 		)
 		(property "Value" "0"
-			(at 177.292 115.062 90)
+			(at 181.102 115.062 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8667,7 +8667,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 177.8 113.03 0)
+			(at 181.61 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8678,7 +8678,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 177.8 113.03 0)
+			(at 181.61 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8689,7 +8689,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 177.8 113.03 0)
+			(at 181.61 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

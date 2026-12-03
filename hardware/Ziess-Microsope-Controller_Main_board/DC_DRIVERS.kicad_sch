@@ -4067,7 +4067,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "4.7k"
 			(at 50.8 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5340,7 +5340,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "27k"
+		(property "Value" "22k"
 			(at 184.15 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5970,9 +5970,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "5e6d7dd6-80b7-495b-8c10-3d53109979b2")
 		(property "Reference" "C162"
@@ -6229,7 +6229,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1.62k"
+		(property "Value" "1.5k"
 			(at 203.2 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7755,7 +7755,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "6.8k"
+		(property "Value" "5.1k"
 			(at 73.025 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8059,9 +8059,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "a9d804bd-7dcf-4813-9be8-40345d721831")
 		(property "Reference" "C106"
@@ -9008,9 +9008,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "d0dccc3d-63ad-45fe-9319-d1f0bd38c87e")
 		(property "Reference" "C161"
@@ -9096,7 +9096,7 @@
 		(dnp yes)
 		(uuid "d48f3f27-2b5e-46f3-a70f-806eb99950e7")
 		(property "Reference" "R103"
-			(at 160.02 109.855 0)
+			(at 161.29 109.728 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9267,7 +9267,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "4.7k"
 			(at 53.34 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9804,7 +9804,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "6.8k"
+		(property "Value" "5.1k"
 			(at 76.835 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10687,9 +10687,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "ff46cec7-ea7b-4569-adaa-412741bd2fa1")
 		(property "Reference" "C107"
