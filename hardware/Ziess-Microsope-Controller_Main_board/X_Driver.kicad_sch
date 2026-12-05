@@ -2051,7 +2051,7 @@
 	)
 	(text "50V"
 		(exclude_from_sim no)
-		(at 176.53 43.18 0)
+		(at 177.038 48.006 0)
 		(effects
 			(font
 				(size 1.27 1.27)

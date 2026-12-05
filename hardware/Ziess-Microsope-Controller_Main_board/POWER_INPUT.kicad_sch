@@ -5923,7 +5923,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47uF"
+		(property "Value" "4.7uF"
 			(at 254 86.3662 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8198,7 +8198,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47uF"
+		(property "Value" "4.7uF"
 			(at 269.24 86.3662 0)
 			(show_name no)
 			(do_not_autoplace no)
