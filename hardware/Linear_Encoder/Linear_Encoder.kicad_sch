@@ -962,6 +962,171 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Diode:PESD5V0S1UL"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PESD5V0S1UL"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_SMD:D_SOD-882"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESD5V0S1UL.pdf"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unidirectional ESD protection diode, 5V, SOD-882"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "D*SOD?882"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PESD5V0S1UL_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "PESD5V0S1UL_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "New_Library:AS5311-ATST-500"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1484,257 +1649,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Power_Protection:RCLAMP0502B"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "RCLAMP0502B"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-416"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.semtech.com/products/circuit-protection/low-capacitance/rclamp0502b"
-				(at 1.27 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Low capacitance unidirectional dual ESD protection diode, SC-75"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "tvs unidirectional"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT?416*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "RCLAMP0502B_0_1"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 2.54) (xy -1.27 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy -1.27 2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 1.27) (xy 0 3.81) (xy 2.54 2.54) (xy 0 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 3.81) (xy 2.54 1.27) (xy 2.032 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "RCLAMP0502B_1_1"
-				(circle
-					(center -1.27 0)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.54) (xy -1.27 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -3.81) (xy 0 -1.27) (xy 2.54 -2.54) (xy 0 -3.81)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -1.27) (xy 2.54 -3.81) (xy 2.032 -3.81)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 5.08 2.54 180)
-					(length 2.54)
-					(name "K1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -2.54 180)
-					(length 2.54)
-					(name "K2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
@@ -2118,10 +2032,22 @@
 		(uuid "10d1d020-3540-421d-acd0-c4e1d987bc6a")
 	)
 	(junction
-		(at 166.37 111.76)
+		(at 179.07 133.35)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "4485c196-a726-4c44-8d11-3b8be78e0945")
+		(uuid "1bfe6ea1-3372-4667-b4d1-e35edfafbe5e")
+	)
+	(junction
+		(at 171.45 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "22d0eef1-92b3-4dec-8adb-a44729d94a52")
+	)
+	(junction
+		(at 175.26 133.35)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4ccceb57-f631-4246-8871-b72f6fb116a2")
 	)
 	(junction
 		(at 149.86 90.17)
@@ -2130,16 +2056,22 @@
 		(uuid "57544b5f-4897-4a44-9627-2c99317b9116")
 	)
 	(junction
+		(at 163.83 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7d8050bd-9789-4f58-abaa-e33e17266596")
+	)
+	(junction
 		(at 121.92 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "83c7be46-af48-4d3f-b97c-3e767f8b7b76")
 	)
 	(junction
-		(at 190.5 116.84)
+		(at 186.69 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "87bd1bbf-07de-4b69-b2f0-8ef2cc0f0c69")
+		(uuid "89f5b440-f193-4009-b683-722e7fc639fb")
 	)
 	(junction
 		(at 160.02 90.17)
@@ -2166,22 +2098,22 @@
 		(uuid "b46a243a-1583-46ab-989e-798bfbc4b0e4")
 	)
 	(junction
-		(at 195.58 119.38)
+		(at 132.08 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "c7026b00-df68-4140-ab9d-436f97b31875")
+		(uuid "e1a2bee4-118b-4286-8c05-e37be33eed4e")
 	)
 	(junction
 		(at 171.45 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "cf6dcf35-a1f1-4e65-a0ea-318bfdcc9b57")
+		(uuid "e2686028-501b-48ee-bd88-4bab5c0f7df2")
 	)
 	(junction
-		(at 132.08 80.01)
+		(at 179.07 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e1a2bee4-118b-4286-8c05-e37be33eed4e")
+		(uuid "efd50c65-af3a-4795-8a1a-562f24228156")
 	)
 	(junction
 		(at 127 100.33)
@@ -2235,6 +2167,26 @@
 	)
 	(wire
 		(pts
+			(xy 171.45 133.35) (xy 175.26 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09296f14-e454-43f7-8c70-7044aa835998")
+	)
+	(wire
+		(pts
+			(xy 179.07 116.84) (xy 204.47 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c6ebde2-4c8d-4351-9ce7-85e714e77da9")
+	)
+	(wire
+		(pts
 			(xy 62.23 116.84) (xy 62.23 114.3)
 		)
 		(stroke
@@ -2245,7 +2197,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 116.84) (xy 204.47 116.84)
+			(xy 140.97 116.84) (xy 179.07 116.84)
 		)
 		(stroke
 			(width 0)
@@ -2285,16 +2237,6 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 111.76) (xy 166.37 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "20d6c07a-a569-4a26-984e-c68eb468f89a")
-	)
-	(wire
-		(pts
 			(xy 116.84 97.79) (xy 116.84 100.33)
 		)
 		(stroke
@@ -2305,16 +2247,6 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 134.62) (xy 168.91 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2492a028-06f3-48b9-acc5-52713628afd9")
-	)
-	(wire
-		(pts
 			(xy 50.8 77.47) (xy 163.83 77.47)
 		)
 		(stroke
@@ -2322,6 +2254,16 @@
 			(type default)
 		)
 		(uuid "27433d0f-a988-43f5-981a-85ec46d3aba3")
+	)
+	(wire
+		(pts
+			(xy 163.83 111.76) (xy 205.74 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36ff5e52-43a6-497f-89e9-574128ab94b2")
 	)
 	(wire
 		(pts
@@ -2345,6 +2287,16 @@
 	)
 	(wire
 		(pts
+			(xy 171.45 114.3) (xy 171.45 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3aa1e339-c351-471e-ae57-29051b106465")
+	)
+	(wire
+		(pts
 			(xy 121.92 81.28) (xy 179.07 81.28)
 		)
 		(stroke
@@ -2352,16 +2304,6 @@
 			(type default)
 		)
 		(uuid "3e9d5151-f2b6-4452-b9e2-93910e9371b3")
-	)
-	(wire
-		(pts
-			(xy 166.37 111.76) (xy 101.6 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4a8753a2-87ad-4ca0-9296-30785fc5a641")
 	)
 	(wire
 		(pts
@@ -2375,7 +2317,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 119.38) (xy 135.89 119.38)
+			(xy 110.49 119.38) (xy 135.89 119.38)
 		)
 		(stroke
 			(width 0)
@@ -2392,16 +2334,6 @@
 			(type default)
 		)
 		(uuid "5473acc1-7458-4272-bd11-db1bb0ead8bd")
-	)
-	(wire
-		(pts
-			(xy 190.5 116.84) (xy 190.5 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "54b97cad-9917-48b4-89c5-69a98a0d5c3a")
 	)
 	(wire
 		(pts
@@ -2425,7 +2357,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 111.76) (xy 166.37 111.76)
+			(xy 101.6 111.76) (xy 163.83 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2485,27 +2417,17 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 114.3) (xy 171.45 114.3)
+			(xy 179.07 130.81) (xy 179.07 133.35)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "5ee3bb12-ff2e-4b21-aca5-8df73134c7a9")
+		(uuid "60eb2b94-15bd-4902-879c-3342c0633974")
 	)
 	(wire
 		(pts
-			(xy 195.58 119.38) (xy 195.58 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "61afb68d-0280-43ce-a808-4b4acf30e9d1")
-	)
-	(wire
-		(pts
-			(xy 105.41 123.19) (xy 105.41 119.38)
+			(xy 110.49 123.19) (xy 110.49 119.38)
 		)
 		(stroke
 			(width 0)
@@ -2565,13 +2487,13 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 116.84) (xy 190.5 116.84)
+			(xy 171.45 130.81) (xy 171.45 133.35)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7c153bba-9086-4941-9976-413e1b799a84")
+		(uuid "75aba599-f1dd-4b9e-9dae-22cd26f91a9f")
 	)
 	(wire
 		(pts
@@ -2585,7 +2507,17 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 123.19) (xy 105.41 123.19)
+			(xy 179.07 133.35) (xy 175.26 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83f4c29a-8303-4320-b388-4e25747a588a")
+	)
+	(wire
+		(pts
+			(xy 57.15 123.19) (xy 110.49 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2622,6 +2554,16 @@
 			(type default)
 		)
 		(uuid "8701b521-5021-4f07-aab8-b743b820628c")
+	)
+	(wire
+		(pts
+			(xy 163.83 111.76) (xy 163.83 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8715058a-d82c-43bd-9a6a-db4b9aa1fbc6")
 	)
 	(wire
 		(pts
@@ -2665,16 +2607,6 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 114.3) (xy 171.45 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c7b6372-5223-4b77-9008-8c70ed7dc7d4")
-	)
-	(wire
-		(pts
 			(xy 49.53 127) (xy 49.53 125.73)
 		)
 		(stroke
@@ -2682,6 +2614,16 @@
 			(type default)
 		)
 		(uuid "9f3b1605-8f31-49ee-a5f1-eb4c44501168")
+	)
+	(wire
+		(pts
+			(xy 186.69 119.38) (xy 212.09 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a10ff378-1ec6-422e-a33e-84440c0bd6af")
 	)
 	(wire
 		(pts
@@ -2705,6 +2647,16 @@
 	)
 	(wire
 		(pts
+			(xy 163.83 133.35) (xy 171.45 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2a11483-a4f8-4b55-924d-5cbfd5446196")
+	)
+	(wire
+		(pts
 			(xy 127 100.33) (xy 133.35 100.33)
 		)
 		(stroke
@@ -2725,13 +2677,23 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 114.3) (xy 212.09 114.3)
+			(xy 101.6 114.3) (xy 171.45 114.3)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "b183111c-50af-4cea-b27a-bffb5a2d4fba")
+	)
+	(wire
+		(pts
+			(xy 175.26 137.16) (xy 175.26 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4dcac04-96bb-4991-a690-d0a8b75f7f4d")
 	)
 	(wire
 		(pts
@@ -2762,16 +2724,6 @@
 			(type default)
 		)
 		(uuid "b987b2da-80e5-4eb7-8fc2-ecbccd2682ed")
-	)
-	(wire
-		(pts
-			(xy 195.58 119.38) (xy 212.09 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b98b6131-97ff-474c-a76b-bb6b486c89be")
 	)
 	(wire
 		(pts
@@ -2865,6 +2817,26 @@
 	)
 	(wire
 		(pts
+			(xy 186.69 130.81) (xy 186.69 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1d35c64-38ba-4889-9e64-d7d89f530116")
+	)
+	(wire
+		(pts
+			(xy 186.69 119.38) (xy 186.69 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d20dc551-7967-4af0-a97e-d54b693e2866")
+	)
+	(wire
+		(pts
 			(xy 121.92 69.85) (xy 121.92 66.04)
 		)
 		(stroke
@@ -2885,6 +2857,26 @@
 	)
 	(wire
 		(pts
+			(xy 171.45 114.3) (xy 212.09 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d79456af-8ab0-46f9-8134-e2c080e9d9f0")
+	)
+	(wire
+		(pts
+			(xy 163.83 130.81) (xy 163.83 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9c29f34-f450-4e97-b4b8-2efc7cd82690")
+	)
+	(wire
+		(pts
 			(xy 127 90.17) (xy 149.86 90.17)
 		)
 		(stroke
@@ -2892,6 +2884,16 @@
 			(type default)
 		)
 		(uuid "dd0a11c7-f246-429c-8b31-c8ffd2821b9f")
+	)
+	(wire
+		(pts
+			(xy 179.07 116.84) (xy 179.07 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de877958-fbbe-40d6-aa3d-ad018925c383")
 	)
 	(wire
 		(pts
@@ -2912,16 +2914,6 @@
 			(type default)
 		)
 		(uuid "e49dd018-1c61-4ac4-88c4-edf3107bb7ad")
-	)
-	(wire
-		(pts
-			(xy 193.04 134.62) (xy 193.04 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e9875ec0-5bf6-4691-9cef-a3ba783b75fd")
 	)
 	(wire
 		(pts
@@ -2995,6 +2987,16 @@
 	)
 	(wire
 		(pts
+			(xy 186.69 133.35) (xy 179.07 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3d09988-8ff6-45e4-b767-f55839a9f9af")
+	)
+	(wire
+		(pts
 			(xy 204.47 110.49) (xy 212.09 110.49)
 		)
 		(stroke
@@ -3025,7 +3027,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 119.38) (xy 195.58 119.38)
+			(xy 140.97 119.38) (xy 186.69 119.38)
 		)
 		(stroke
 			(width 0)
@@ -3341,7 +3343,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Library:WL-SMCW_0603"
+		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
 			(at 137.16 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -3391,7 +3393,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 193.04 135.89 0)
+		(at 175.26 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3401,7 +3403,7 @@
 		(dnp no)
 		(uuid "0e6133de-8dce-4462-a6b5-15d9e026480d")
 		(property "Reference" "#PWR07"
-			(at 193.04 142.24 0)
+			(at 175.26 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3412,7 +3414,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 193.04 139.7 0)
+			(at 175.26 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3422,7 +3424,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.04 135.89 0)
+			(at 175.26 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3433,7 +3435,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 135.89 0)
+			(at 175.26 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3444,7 +3446,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 193.04 135.89 0)
+			(at 175.26 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3694,6 +3696,171 @@
 			(project "Linear_Encoder"
 				(path "/02c489a6-4531-49a6-a962-7c20bd9a18c1"
 					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:PESD5V0S1UL")
+		(at 186.69 127 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "43df0706-e5b0-4871-8255-343c39de06b5")
+		(property "Reference" "D2"
+			(at 189.23 125.7299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PESD5V0S1UL"
+			(at 189.23 128.2699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 181.61 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESD5V0S1UL.pdf"
+			(at 191.77 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unidirectional ESD protection diode, 5V, SOD-882"
+			(at 194.31 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "5d852cae-8a41-48f8-8527-aa0754790f6e")
+		)
+		(pin "1"
+			(uuid "68e462f5-74c3-46f2-9324-cf325e7c9569")
+		)
+		(instances
+			(project "Linear_Encoder"
+				(path "/02c489a6-4531-49a6-a962-7c20bd9a18c1"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:PESD5V0S1UL")
+		(at 163.83 127 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "495b7e07-f66f-4a94-894e-554a15903794")
+		(property "Reference" "D5"
+			(at 166.37 125.7299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PESD5V0S1UL"
+			(at 166.37 128.2699 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 158.75 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESD5V0S1UL.pdf"
+			(at 168.91 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unidirectional ESD protection diode, 5V, SOD-882"
+			(at 171.45 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e75d940a-8adc-4ef5-a50d-21eb7f90e7fe")
+		)
+		(pin "1"
+			(uuid "74bc1ecb-9e11-4def-8711-c7ecf9063a1a")
+		)
+		(instances
+			(project "Linear_Encoder"
+				(path "/02c489a6-4531-49a6-a962-7c20bd9a18c1"
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -3951,7 +4118,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 153.67 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -4165,91 +4332,6 @@
 			(project "Linear_Encoder"
 				(path "/02c489a6-4531-49a6-a962-7c20bd9a18c1"
 					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Power_Protection:RCLAMP0502B")
-		(at 193.04 129.54 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6f92d729-d92b-47a8-bfe3-3a167ba567f2")
-		(property "Reference" "D2"
-			(at 198.12 128.2064 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "SP0502BAHTG"
-			(at 198.12 130.7464 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 200.66 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.semtech.com/products/circuit-protection/low-capacitance/rclamp0502b"
-			(at 190.5 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Low capacitance unidirectional dual ESD protection diode, SC-75"
-			(at 193.04 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f390f771-c26a-4ef3-9ecc-0b02eeed7930")
-		)
-		(pin "3"
-			(uuid "c81abd95-07ec-4aaa-ba96-1c24bc1457cf")
-		)
-		(pin "2"
-			(uuid "dd7a7eb1-6c38-4742-8156-3bff0337a683")
-		)
-		(instances
-			(project "Linear_Encoder"
-				(path "/02c489a6-4531-49a6-a962-7c20bd9a18c1"
-					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -4497,6 +4579,89 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:PESD5V0S1UL")
+		(at 171.45 127 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "874904c2-e15f-44ff-aac5-d02e48aae4bc")
+		(property "Reference" "D4"
+			(at 173.99 125.7299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PESD5V0S1UL"
+			(at 173.99 128.2699 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 166.37 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESD5V0S1UL.pdf"
+			(at 176.53 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unidirectional ESD protection diode, 5V, SOD-882"
+			(at 179.07 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "94ec840e-1f00-4e11-a814-e4100ee75c59")
+		)
+		(pin "1"
+			(uuid "346dfbcf-db1b-4335-867f-875f691f098b")
+		)
+		(instances
+			(project "Linear_Encoder"
+				(path "/02c489a6-4531-49a6-a962-7c20bd9a18c1"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 116.84 95.25 0)
 		(unit 1)
@@ -4572,91 +4737,6 @@
 			(project "Linear_Encoder"
 				(path "/02c489a6-4531-49a6-a962-7c20bd9a18c1"
 					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Power_Protection:RCLAMP0502B")
-		(at 168.91 129.54 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "92b617ec-62a9-4b09-893d-519e59dd6f67")
-		(property "Reference" "D3"
-			(at 173.99 128.2064 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "SP0502BAHTG"
-			(at 173.99 130.7464 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 176.53 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.semtech.com/products/circuit-protection/low-capacitance/rclamp0502b"
-			(at 166.37 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Low capacitance unidirectional dual ESD protection diode, SC-75"
-			(at 168.91 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a64853f8-e429-4e84-b9d5-fe6a477bfb77")
-		)
-		(pin "3"
-			(uuid "6efe89e0-ae1c-429a-8f61-9c272394a6f2")
-		)
-		(pin "2"
-			(uuid "b2b13ab0-430d-4b62-9ea6-e59eb8c2ce12")
-		)
-		(instances
-			(project "Linear_Encoder"
-				(path "/02c489a6-4531-49a6-a962-7c20bd9a18c1"
-					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -5141,83 +5221,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 168.91 135.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d65a2cc8-add9-4721-9e1a-d8f7bf5ef4b1")
-		(property "Reference" "#PWR08"
-			(at 168.91 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 168.91 139.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 168.91 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 168.91 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 168.91 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "06e29c0a-b4ee-4d40-93f1-f2434f8971e1")
-		)
-		(instances
-			(project "Linear_Encoder"
-				(path "/02c489a6-4531-49a6-a962-7c20bd9a18c1"
-					(reference "#PWR08")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 149.86 90.17 0)
 		(unit 1)
@@ -5366,6 +5369,89 @@
 			(project "Linear_Encoder"
 				(path "/02c489a6-4531-49a6-a962-7c20bd9a18c1"
 					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:PESD5V0S1UL")
+		(at 179.07 127 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ec7746ce-3f18-4b96-9dbb-0fdef48fe007")
+		(property "Reference" "D3"
+			(at 181.61 125.7299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PESD5V0S1UL"
+			(at 181.61 128.2699 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-882"
+			(at 173.99 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PESD5V0S1UL.pdf"
+			(at 184.15 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unidirectional ESD protection diode, 5V, SOD-882"
+			(at 186.69 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d8a816ff-8e36-4fd9-88da-a7f812c97e9e")
+		)
+		(pin "1"
+			(uuid "2ba15d2d-6484-4ce2-bd36-a605afc16fbd")
+		)
+		(instances
+			(project "Linear_Encoder"
+				(path "/02c489a6-4531-49a6-a962-7c20bd9a18c1"
+					(reference "D3")
 					(unit 1)
 				)
 			)
