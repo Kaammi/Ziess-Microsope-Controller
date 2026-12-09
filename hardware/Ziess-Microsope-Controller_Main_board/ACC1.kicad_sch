@@ -9852,7 +9852,7 @@
 		(dnp no)
 		(uuid "ec5c00a3-a0f7-4ff5-9b16-229ac0bfcfd9")
 		(property "Reference" "D15"
-			(at 219.456 75.946 90)
+			(at 220.218 75.946 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

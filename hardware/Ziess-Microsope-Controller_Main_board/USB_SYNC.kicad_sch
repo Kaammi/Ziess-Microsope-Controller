@@ -7784,7 +7784,7 @@
 		(dnp no)
 		(uuid "a63d9440-42b5-421c-bdab-e69cff3fe303")
 		(property "Reference" "R55"
-			(at 125.73 111.252 90)
+			(at 126.492 110.998 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7794,7 +7794,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47"
+		(property "Value" "330"
 			(at 126.746 115.062 90)
 			(show_name no)
 			(do_not_autoplace no)
