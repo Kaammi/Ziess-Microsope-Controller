@@ -7355,7 +7355,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMAJ15A"
+		(property "Value" "SMAJ13A"
 			(at 68.326 56.642 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7594,7 +7594,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMAJ15A"
+		(property "Value" "SMAJ13A"
 			(at 271.526 83.312 90)
 			(show_name no)
 			(do_not_autoplace no)
